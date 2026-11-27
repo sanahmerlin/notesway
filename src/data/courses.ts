@@ -1,5 +1,5 @@
 import violinImage from "@/assets/alizu_violin.png";
-import pianoDark from "@/assets/piano-dark.jpg";
+import pianoImage from "@/assets/niana_piano.png";
 import guitarDark from "@/assets/guitar-dark.jpg";
 import vocalsDark from "@/assets/vocals-dark.jpg";
 import danceDark from "@/assets/dance-dark.jpg";
@@ -42,8 +42,8 @@ export const courses: Course[] = [
   {
     id: "piano",
     title: "Piano",
-    image: pianoDark,
-    alt: "Piano keys in dramatic dark lighting",
+    image: pianoImage,
+    alt: "Young girl smiling and playing the piano",
     description:
       "Begin with your very first notes on the keys and build up to playing full songs with both hands.",
     overview:
