@@ -1,4 +1,4 @@
-import violinImage from "@/assets/alizu_violin.PNG";
+import violinImage from "@/assets/alizu_violin.png";
 import pianoDark from "@/assets/piano-dark.jpg";
 import guitarDark from "@/assets/guitar-dark.jpg";
 import vocalsDark from "@/assets/vocals-dark.jpg";
@@ -24,7 +24,7 @@ export const courses: Course[] = [
     id: "violin",
     title: "Violin",
     image: violinImage,
-    alt: "Young boy smiling and playing a violin",
+    alt: "Young girl playing the violin",
     description:
       "Start from scratch and learn how to hold the bow, play clear notes, and enjoy simple tunes step by step.",
     overview:
