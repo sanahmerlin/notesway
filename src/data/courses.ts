@@ -47,15 +47,15 @@ export const courses: Course[] = [
     description:
       "Develop mastery across classical repertoire, jazz harmony, and modern composition on the piano.",
     overview:
-      "From classical foundations to contemporary styles, our piano course builds technical precision and artistic interpretation. Each student receives a tailored curriculum that matches their pace, ambitions, and musical interests.",
+      "You don't need any prior musical experience to start. Our piano course guides you step by step—from finding your first notes on the keyboard to playing full songs with both hands. Following the internationally recognized Trinity College London syllabus, you can learn purely for enjoyment or take optional graded exams (Initial to Grade 8) to earn global certificates.",
     learn: [
-      "Hand position, finger independence, and pedaling",
-      "Music theory, harmony, and chord progressions",
-      "Sight-reading and ear training",
-      "Classical, jazz, and modern repertoire",
-      "Performance preparation and stage presence",
+      "Comfortably placing your hands and moving fingers smoothly across the keys",
+      "Reading music notes step by step—starting simple and building up naturally",
+      "Playing a tune with one hand while adding simple backing notes or chords with the other",
+      "Playing familiar classical pieces, popular songs, and basic music rules made easy",
+      "Feeling relaxed and confident when playing a song from start to finish",
     ],
-    duration: "3 months per level · 5 levels",
+    duration: "Flexible — takes as long as you need as you learn (Initial to Grade 8)",
     mode: "Online",
   },
   {
