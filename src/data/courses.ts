@@ -26,7 +26,7 @@ export const courses: Course[] = [
     image: violinDark,
     alt: "Violin in dramatic dark lighting",
     description:
-      "Refine your technique and artistry through disciplined violin training.",
+      "Start from scratch and learn how to hold the bow, play clear notes, and enjoy simple tunes step by step.",
     overview:
       "Learn how to draw a smooth, pleasant sound from the violin through calm, step-by-step guidance. Following the Trinity College London syllabus, beginners learn posture, bow control, and finger placement at a comfortable speed, with the option to work toward official international grade certificates.",
     learn: [
@@ -45,7 +45,7 @@ export const courses: Course[] = [
     image: pianoDark,
     alt: "Piano keys in dramatic dark lighting",
     description:
-      "Develop mastery across classical repertoire, jazz harmony, and modern composition on the piano.",
+      "Begin with your very first notes on the keys and build up to playing full songs with both hands.",
     overview:
       "You don't need any prior musical experience to start. Our piano course guides you step by step—from finding your first notes on the keyboard to playing full songs with both hands. Following the internationally recognized Trinity College London syllabus, you can learn purely for enjoyment or take optional graded exams (Initial to Grade 8) to earn global certificates.",
     learn: [
@@ -64,7 +64,7 @@ export const courses: Course[] = [
     image: guitarDark,
     alt: "Guitar in dramatic dark lighting",
     description:
-      "From fingerstyle precision to expressive performance — build your voice on the guitar.",
+      "Learn how to hold the guitar, strum chords, and play real songs step by step, even as a total beginner.",
     overview:
       "Pick up the guitar with confidence, even if you've never held one before. Aligned with Trinity College London's Classical or Rock & Pop tracks, this course teaches you how to make clean sounds, strum along to songs, and earn recognized certificates if you choose to take exams.",
     learn: [
@@ -84,7 +84,7 @@ export const courses: Course[] = [
     image: vocalsDark,
     alt: "Vocalist singing in dramatic dark lighting",
     description:
-      "Develop vocal range, breath control, and performance skills across various styles.",
+      "Build steady pitch, comfortable breathing, and clear rhythm step by step with traditional melodies.",
     overview:
       "Learn to sing with better control, steadier pitch, and more confidence in a welcoming online space. This structured course introduces traditional Carnatic singing step by step so beginners can build strong vocal habits without feeling lost.",
     learn: [
@@ -103,7 +103,7 @@ export const courses: Course[] = [
     image: danceDark,
     alt: "Classical dancer in dramatic dark lighting",
     description:
-      "Learn graceful movement, rhythm, and expression through structured dance training rooted in tradition.",
+      "Develop rhythm, balance, and confident movement through easy-to-follow steps and routines with no experience needed.",
     overview:
       "Build coordination, rhythm, and confidence through guided movement—no dance background needed. Inspired by Trinity College London's performing arts framework, classes break steps and timing into easy pieces so learners of any age can enjoy moving to music.",
     learn: [
@@ -122,7 +122,7 @@ export const courses: Course[] = [
     image: drumsImage,
     alt: "Young girl smiling and playing a drum set",
     description:
-      "Master rhythm, coordination, and tempo control through energetic and structured drum kit training.",
+      "Learn steady beats, timing, and hand-foot coordination while playing along to music from day one.",
     overview:
       "Build rhythm, timing, and coordination from the ground up. Using Trinity College London's Rock & Pop Drum Kit syllabus, complete beginners start with simple beats and work up to playing along with real backing tracks—with optional graded exams along the way.",
     learn: [
