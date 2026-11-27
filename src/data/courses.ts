@@ -3,7 +3,7 @@ import pianoDark from "@/assets/piano-dark.jpg";
 import guitarDark from "@/assets/guitar-dark.jpg";
 import vocalsDark from "@/assets/vocals-dark.jpg";
 import danceDark from "@/assets/dance-dark.jpg";
-import drumsImage from "@/assets/drums.jpg";
+import drumsImage from "@/assets/aarav_drums.png";
 
 export interface Course {
   id: string;
@@ -120,7 +120,7 @@ export const courses: Course[] = [
     id: "drums",
     title: "Drums",
     image: drumsImage,
-    alt: "Young girl smiling and playing a drum set",
+    alt: "Young boy smiling and playing a drum set",
     description:
       "Learn steady beats, timing, and hand-foot coordination while playing along to music from day one.",
     overview:
