@@ -28,15 +28,15 @@ export const courses: Course[] = [
     description:
       "Refine your technique and artistry through disciplined violin training.",
     overview:
-      "Our violin program develops disciplined technique, tonal awareness, and musical expression. Students progress through structured levels — from holding the bow to performing full pieces — with personalized mentoring at every stage.",
+      "Learn how to draw a smooth, pleasant sound from the violin through calm, step-by-step guidance. Following the Trinity College London syllabus, beginners learn posture, bow control, and finger placement at a comfortable speed, with the option to work toward official international grade certificates.",
     learn: [
-      "Proper bow technique and posture",
-      "Scales, arpeggios, and intonation",
-      "Sight-reading and music theory",
-      "Vibrato, dynamics, and expression",
-      "Solo and ensemble performance",
+      "Standing or sitting well, holding the violin comfortably, and moving the bow evenly",
+      "Putting fingers in the right spots so notes sound clear and pleasant rather than squeaky",
+      "Following rhythm and reading basic sheet music at a gentle pace",
+      "Playing sweet, approachable classical tunes and everyday melodies",
+      "Optional preparation for Trinity College London graded exams (Initial to Grade 8)",
     ],
-    duration: "3 months per level · 4 levels",
+    duration: "Flexible — takes as long as you need as you learn (Initial to Grade 8)",
     mode: "Online",
   },
   {
@@ -86,15 +86,15 @@ export const courses: Course[] = [
     description:
       "Develop vocal range, breath control, and performance skills across various styles.",
     overview:
-      "Our vocal program trains students in breath control, pitch accuracy, and expressive singing. Each level builds confidence and vocal range through structured exercises and repertoire.",
+      "Learn to sing with better control, steadier pitch, and more confidence in a welcoming online space. This structured course introduces traditional Carnatic singing step by step so beginners can build strong vocal habits without feeling lost.",
     learn: [
-      "Breath support and diaphragmatic control",
-      "Pitch accuracy and ear training",
-      "Vocal range expansion and registers",
-      "Various vocal styles and repertoire",
-      "Stage presence and microphone technique",
+      "Simple breathing habits that help you sing smoothly without straining your voice",
+      "Listening carefully and matching musical notes (swaras) accurately",
+      "Keeping a steady beat and rhythm (talam) while you sing",
+      "Classic foundational exercises (Sarali Varisai, Geethams) that lead into full songs",
+      "Singing expressively and comfortably for family, gatherings, or recitals",
     ],
-    duration: "3 months per level · 4 levels",
+    duration: "Flexible — takes as long as you need as you learn (Beginner to Advanced)",
     mode: "Online",
   },
   {
@@ -105,15 +105,15 @@ export const courses: Course[] = [
     description:
       "Learn graceful movement, rhythm, and expression through structured dance training rooted in tradition.",
     overview:
-      "Our dance program combines traditional and contemporary forms, building grace, rhythm, and expression. Students learn foundational movements, choreography, and performance skills in a structured and encouraging environment.",
+      "Build coordination, rhythm, and confidence through guided movement—no dance background needed. Inspired by Trinity College London's performing arts framework, classes break steps and timing into easy pieces so learners of any age can enjoy moving to music.",
     learn: [
-      "Basic postures, adavus, and footwork",
-      "Rhythm and tala coordination",
-      "Hand gestures (mudras) and facial expressions",
-      "Choreography and sequence building",
-      "Stage performance and presentation",
+      "Everyday posture, balance, stretching, and moving different parts of the body smoothly",
+      "Staying on beat and feeling changes in rhythm and music speed",
+      "Learning basic steps, expressive hand movements, and simple storytelling through dance",
+      "Putting moves together into complete, fun routines at your own speed",
+      "Building stamina and comfort performing in front of others",
     ],
-    duration: "3 months per level · 4 levels",
+    duration: "Flexible — takes as long as you need as you learn (Beginner to Advanced)",
     mode: "Online",
   },
   {
@@ -124,15 +124,15 @@ export const courses: Course[] = [
     description:
       "Master rhythm, coordination, and tempo control through energetic and structured drum kit training.",
     overview:
-      "Our drum kit program builds foundational rhythm, hand-foot coordination, and timing accuracy. From basic beats to advanced rudiments and fills, students learn to play across rock, pop, jazz, and Latin styles with confidence.",
+      "Build rhythm, timing, and coordination from the ground up. Using Trinity College London's Rock & Pop Drum Kit syllabus, complete beginners start with simple beats and work up to playing along with real backing tracks—with optional graded exams along the way.",
     learn: [
-      "Rudiments, hand-foot coordination, and posture",
-      "Basic rock, pop, and jazz beats",
-      "Fill-ins, tempo control, and timing precision",
-      "Reading drum sheet music and notation",
-      "Playing along with tracks and solo performance",
+      "Holding drumsticks naturally and controlling how fast or loud you play",
+      "Getting your hands and feet to work together for steady, reliable beats",
+      "Reading straightforward drum patterns and following how a song is put together",
+      "Playing along to energetic rock, pop, and groove backing tracks",
+      "Optional preparation for Trinity Rock & Pop graded exams (Initial to Grade 8)",
     ],
-    duration: "3 months per level · 4 levels",
+    duration: "Flexible — takes as long as you need as you learn (Initial to Grade 8)",
     mode: "Online",
   },
 ];
