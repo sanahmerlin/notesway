@@ -42,7 +42,7 @@ const CoursesSection = () => {
               </div>
               <div className="p-6 flex flex-col flex-1">
                 <h3 className="font-display text-xl font-bold text-primary mb-3">
-                  {course.title}
+                  {course.cardTitle || course.title}
                 </h3>
                 <p className="text-sm text-muted-foreground leading-relaxed mb-5 font-light">
                   {course.description}

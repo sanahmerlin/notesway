@@ -8,6 +8,7 @@ import drumsImage from "@/assets/drums.jpg";
 export interface Course {
   id: string;
   title: string;
+  cardTitle?: string;
   image: string;
   alt: string;
   description: string;
@@ -79,6 +80,7 @@ export const courses: Course[] = [
   {
     id: "vocals",
     title: "Vocals",
+    cardTitle: "Vocals (Carnatic)",
     image: vocalsDark,
     alt: "Vocalist singing in dramatic dark lighting",
     description:
