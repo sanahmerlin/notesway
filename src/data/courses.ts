@@ -2,7 +2,7 @@ import violinImage from "@/assets/alizu_violin.png";
 import pianoImage from "@/assets/niana_piano.png";
 import guitarDark from "@/assets/guitar-dark.jpg";
 import vocalsDark from "@/assets/vocals-dark.jpg";
-import danceDark from "@/assets/dance-dark.jpg";
+import danceImage from "@/assets/haizu_dance.png";
 import drumsImage from "@/assets/aarav_drums.png";
 
 export interface Course {
@@ -100,8 +100,8 @@ export const courses: Course[] = [
   {
     id: "dance",
     title: "Dance",
-    image: danceDark,
-    alt: "Classical dancer in dramatic dark lighting",
+    image: danceImage,
+    alt: "Young girl happily dancing in a white dress",
     description:
       "Develop rhythm, balance, and confident movement through easy-to-follow steps and routines with no experience needed.",
     overview:
