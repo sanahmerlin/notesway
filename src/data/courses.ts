@@ -66,15 +66,15 @@ export const courses: Course[] = [
     description:
       "From fingerstyle precision to expressive performance — build your voice on the guitar.",
     overview:
-      "Whether acoustic or electric, our guitar program covers essential techniques and creative expression. Students learn to play with confidence, developing their own musical voice through structured yet flexible instruction.",
+      "Pick up the guitar with confidence, even if you've never held one before. Aligned with Trinity College London's Classical or Rock & Pop tracks, this course teaches you how to make clean sounds, strum along to songs, and earn recognized certificates if you choose to take exams.",
     learn: [
-      "Chords, strumming patterns, and fingerpicking",
-      "Scales, modes, and improvisation",
-      "Music theory applied to the fretboard",
-      "Song arrangement and composition",
-      "Performance techniques and confidence building",
+      "Holding the guitar comfortably, tuning it, and pressing strings cleanly without hurting your fingers",
+      "Everyday strumming patterns, basic chords, and plucking individual strings",
+      "Reading simple music notes and easy guitar charts",
+      "Playing real acoustic, rock, or classical tunes step by step",
+      "Optional preparation for Trinity graded exams (Initial to Grade 8)",
     ],
-    duration: "3 months per level · 4 levels",
+    duration: "Flexible — takes as long as you need as you learn (Initial to Grade 8)",
     mode: "Online",
   },
   {
