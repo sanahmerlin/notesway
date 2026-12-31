@@ -13,7 +13,7 @@ const CoursesSection = () => {
   };
 
   return (
-    <section id="courses" className="section-padding bg-background">
+    <section id="courses" className="section-padding bg-wash-sky">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-12 sm:mb-16 lg:mb-20">
           <p className="text-xs uppercase tracking-[0.4em] text-accent font-bold mb-4">Programs</p>

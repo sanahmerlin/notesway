@@ -1,6 +1,6 @@
 import violinImage from "@/assets/alizu_violin.png";
 import pianoImage from "@/assets/niana_piano.png";
-import guitarDark from "@/assets/guitar-dark.jpg";
+import guitarImage from "@/assets/guitar.png";
 import vocalsDark from "@/assets/vocals-dark.jpg";
 import danceImage from "@/assets/haizu_dance.png";
 import drumsImage from "@/assets/aarav_drums.png";
@@ -61,7 +61,7 @@ export const courses: Course[] = [
   {
     id: "guitar",
     title: "Guitar",
-    image: guitarDark,
+    image: guitarImage,
     alt: "Guitar in dramatic dark lighting",
     description:
       "Learn how to hold the guitar, strum chords, and play real songs step by step, even as a total beginner.",
