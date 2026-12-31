@@ -1,7 +1,7 @@
 import violinImage from "@/assets/alizu_violin.png";
 import pianoImage from "@/assets/niana_piano.png";
 import guitarImage from "@/assets/guitar.png";
-import vocalsDark from "@/assets/vocals-dark.jpg";
+import vocalsImage from "@/assets/vocals.png";
 import danceImage from "@/assets/haizu_dance.png";
 import drumsImage from "@/assets/aarav_drums.png";
 
@@ -79,9 +79,9 @@ export const courses: Course[] = [
   },
   {
     id: "vocals",
-    title: "Vocals",
-    cardTitle: "Vocals (Carnatic)",
-    image: vocalsDark,
+    title: "Vocals (Western and Carnatic)",
+    cardTitle: "Vocals (Western and Carnatic)",
+    image: vocalsImage,
     alt: "Vocalist singing in dramatic dark lighting",
     description:
       "Build steady pitch, comfortable breathing, and clear rhythm step by step with traditional melodies.",

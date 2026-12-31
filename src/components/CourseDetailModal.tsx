@@ -1,13 +1,12 @@
 import { Dialog, DialogContent } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
-import { Music, Clock, BookOpen } from "lucide-react";
+import { Music, BookOpen } from "lucide-react";
 
 export interface CourseDetail {
   id: string;
   title: string;
   overview: string;
   learn: string[];
-  duration: string;
   mode: string;
   comingSoon?: boolean;
 }
@@ -50,22 +49,12 @@ const CourseDetailModal = ({ course, open, onOpenChange }: CourseDetailModalProp
             </ul>
           </div>
 
-          <div className="grid grid-rows-2 gap-4">
-            <div className="bg-wash-peach rounded-2xl p-5">
-              <Clock className="w-6 h-6 text-accent mb-2" strokeWidth={2} />
-              <h4 className="font-display text-xs font-bold text-foreground uppercase tracking-wider mb-2">
-                Duration
-              </h4>
-              <p className="text-sm text-muted-foreground">{course.duration}</p>
-            </div>
-
-            <div className="bg-wash-mint rounded-2xl p-5">
-              <Music className="w-6 h-6 text-primary mb-2" strokeWidth={2} />
-              <h4 className="font-display text-xs font-bold text-foreground uppercase tracking-wider mb-2">
-                Mode
-              </h4>
-              <p className="text-sm text-muted-foreground">{course.mode}</p>
-            </div>
+          <div className="bg-wash-mint rounded-2xl p-5">
+            <Music className="w-6 h-6 text-primary mb-2" strokeWidth={2} />
+            <h4 className="font-display text-xs font-bold text-foreground uppercase tracking-wider mb-2">
+              Mode
+            </h4>
+            <p className="text-sm text-muted-foreground">{course.mode}</p>
           </div>
         </div>
 
