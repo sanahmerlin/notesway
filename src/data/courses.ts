@@ -1,6 +1,6 @@
 import violinImage from "@/assets/alizu_violin.png";
 import pianoImage from "@/assets/niana_piano.png";
-import guitarImage from "@/assets/guitar.png";
+import guitarImage from "@/assets/guitar2.png";
 import vocalsImage from "@/assets/vocals.png";
 import danceImage from "@/assets/haizu_dance.png";
 import drumsImage from "@/assets/aarav_drums.png";
